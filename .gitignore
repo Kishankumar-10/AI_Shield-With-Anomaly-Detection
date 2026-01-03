@@ -1,0 +1,170 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Environments
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Testing
+.coverage
+.pytest_cache/
+.tox/
+.hypothesis/
+*.cover
+htmlcov/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+backend/ai_shield.db
+**/ai_shield.db
+
+# Logs
+*.log
+logs/
+*.log.*
+backend/logs/
+*.txt
+!backend/tests/*.txt
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+# Model files (uncomment if models are too large for GitHub)
+# Note: Model files are typically large - consider using Git LFS or excluding them
+# backend/models/*.pkl
+# backend/models/*.json
+
+# Keep model directory structure but ignore contents
+backend/models/*.pkl
+backend/models/*.json
+!backend/models/.gitkeep
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# IDE specific
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# AI Shield specific
+# Quarantine directory (contains user data)
+.quarantine/
+
+# Temporary uploads
+backend/temp/
+backend/uploads/
+*.upload
+
+# System files
+*.pid
+*.seed
+*.pid.lock
+

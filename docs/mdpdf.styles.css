@@ -1,0 +1,35 @@
+/* Base layout */
+html, body { background: #ffffff; color: #111827; }
+.markdown-body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; line-height: 1.6; font-size: 14px; padding: 32px; }
+
+/* Headings */
+.markdown-body h1 { font-size: 28px; margin: 0 0 12px; font-weight: 700; }
+.markdown-body h2 { font-size: 22px; margin: 24px 0 8px; font-weight: 700; }
+.markdown-body h3 { font-size: 18px; margin: 20px 0 6px; font-weight: 600; }
+.markdown-body h4 { font-size: 16px; margin: 16px 0 6px; font-weight: 600; }
+
+/* Paragraphs & lists */
+.markdown-body p { margin: 10px 0; }
+.markdown-body ul, .markdown-body ol { margin: 10px 0 10px 22px; }
+
+/* Code blocks */
+.markdown-body pre { background: #0b1020; color: #e5e7eb; padding: 12px 14px; border-radius: 8px; overflow: auto; border: 1px solid #1f2937; }
+.markdown-body code { background: #f3f4f6; padding: 2px 5px; border-radius: 4px; }
+.markdown-body pre code { background: transparent; padding: 0; }
+
+/* Tables */
+.markdown-body table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
+.markdown-body th, .markdown-body td { border: 1px solid #e5e7eb; padding: 8px 10px; }
+.markdown-body th { background: #f9fafb; font-weight: 600; }
+
+/* Blockquotes */
+.markdown-body blockquote { border-left: 3px solid #e5e7eb; margin: 8px 0; padding: 4px 12px; color: #4b5563; }
+
+/* Mermaid container (rendered as SVG) */
+.markdown-body .mermaid { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 6px; padding: 10px; }
+
+/* Print tweaks */
+@page { margin: 16mm; }
+@media print {
+  .markdown-body { padding: 0; }
+}
